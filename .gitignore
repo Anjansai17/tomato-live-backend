@@ -1,0 +1,13 @@
+﻿app/.env
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+*.env
+.venv/
+__pycache__/
+.pytest_cache/
+*_backup_*/
+tomato_live_backup_*/
