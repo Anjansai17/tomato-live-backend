@@ -54,4 +54,4 @@ See [ARCHITECTURE.md](ARCHITECTURE.md).
 `render.yaml` is a starting blueprint. Create PostgreSQL and Redis services in your hosting provider, then configure `DATABASE_URL`, `REDIS_URL`, and `JWT_SECRET_KEY` for both the API and worker. Verify `/health`, `/docs`, authentication, order creation, dispatch, and tracking after deployment.
 
 ## AI usage
-AI assistance was used for planning, code scaffolding, debugging, and documentation. The author must review, test, and understand all submitted code.\n
+AI assistance was used for planning, code scaffolding, debugging, and documentation. The author must review, test, and understand all submitted code.
